@@ -1,0 +1,49 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="28%" cy="6%" r="70%">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="96%" cy="100%" r="55%">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#08090C"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="628" rx="2" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+
+  <!-- monogram -->
+  <rect x="80" y="78" width="92" height="92" rx="22" fill="#0F1116" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="126" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="url(#accent)" text-anchor="middle">TK</text>
+  <text x="192" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#A1A1AA">New York, NY</text>
+  <text x="192" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#6B7280">Open to Data Scientist &amp; AI/ML roles</text>
+
+  <!-- eyebrow -->
+  <text x="82" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="5" fill="#818CF8">DATA SCIENTIST &#183; 5+ YEARS</text>
+
+  <!-- name -->
+  <text x="78" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" fill="#F5F6F7">Tarun Sai Reddy Kummetha</text>
+
+  <!-- subtitle -->
+  <text x="82" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500" fill="#A1A1AA">Machine Learning &#183; Generative AI &#183; Forecasting &#183; Analytics Engineering</text>
+  <rect x="82" y="416" width="64" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- stat blocks -->
+  <text x="82" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F6F7">5+</text>
+  <text x="82" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#9CA3AF">Years in Data Science &amp; AI</text>
+
+  <text x="430" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F6F7">10M+</text>
+  <text x="430" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#9CA3AF">Records modeled in production</text>
+
+  <text x="840" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F6F7">3</text>
+  <text x="840" y="552" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#9CA3AF">Regulated industries delivered</text>
+
+  <text x="1118" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#6B7280" text-anchor="end">github.com/Tarun110</text>
+</svg>
